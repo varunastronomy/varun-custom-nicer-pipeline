@@ -1,14 +1,18 @@
+<!-- PORTFOLIO_VISUAL_START -->
 <p align="center">
-  <img src="assets/varun-custom-nicer-pipeline-banner.png" alt="Varun's Custom NICER Pipeline cover showing NICER observation and data-processing workflow" width="100%">
+  <img src="assets/portfolio-header.gif" width="960" alt="Custom NICER Pipeline · Orchestrate observation reduction and Level-3 products with failure isolation.">
 </p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # Varun's Custom NICER Pipeline
+
+[Varun's Custom NICER Pipeline cover showing NICER observation and data-processing workflow](assets/varun-custom-nicer-pipeline-banner.png)
 
 ### Fault-tolerant NICER reduction and Level-3 product orchestration
 
 [![Quality checks](https://github.com/varunastronomy/varun-custom-nicer-pipeline/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/varun-custom-nicer-pipeline/actions/workflows/quality-checks.yml)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![NICERDAS](https://img.shields.io/badge/External-NICERDAS-2563EB)](https://heasarc.gsfc.nasa.gov/docs/nicer/analysis_threads/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-177E78?logo=python&logoColor=white)](https://www.python.org/)
+[![NICERDAS](https://img.shields.io/badge/External-NICERDAS-177E78)](https://heasarc.gsfc.nasa.gov/docs/nicer/analysis_threads/)
 
 Varun's Custom NICER Pipeline is an independent Python orchestration program for processing multiple NICER observations in numerical ObsID order. It runs NICERDAS calibration and product-generation tasks, isolates failures by observation, and creates a quick-look comparison between the MKF overshoot-rate diagnostic and the source light curve.
 
